@@ -1,0 +1,14 @@
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\bin\Debug\net10.0\ConditionStructure.exe
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\bin\Debug\net10.0\ConditionStructure.deps.json
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\bin\Debug\net10.0\ConditionStructure.runtimeconfig.json
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\bin\Debug\net10.0\ConditionStructure.dll
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\bin\Debug\net10.0\ConditionStructure.pdb
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.AssemblyInfoInputs.cache
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.AssemblyInfo.cs
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.csproj.CoreCompileInputs.cache
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.dll
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\refint\ConditionStructure.dll
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.pdb
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ConditionStructure.genruntimeconfig.cache
+D:\BuiGiaHuy\CN123\C-Sharp\ConditionStructure\ConditionStructure\obj\Debug\net10.0\ref\ConditionStructure.dll

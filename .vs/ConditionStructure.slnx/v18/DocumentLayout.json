@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BuiGiaHuy\\CN123\\C-Sharp\\ConditionStructure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93A892AF-A535-45D6-9138-7C78ED9BC829}|ConditionStructure\\ConditionStructure.csproj|d:\\buigiahuy\\cn123\\c-sharp\\conditionstructure\\conditionstructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A892AF-A535-45D6-9138-7C78ED9BC829}|ConditionStructure\\ConditionStructure.csproj|solutionrelative:conditionstructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BuiGiaHuy\\CN123\\C-Sharp\\ConditionStructure\\ConditionStructure\\Program.cs",
+              "RelativeDocumentMoniker": "ConditionStructure\\Program.cs",
+              "ToolTip": "D:\\BuiGiaHuy\\CN123\\C-Sharp\\ConditionStructure\\ConditionStructure\\Program.cs",
+              "RelativeToolTip": "ConditionStructure\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T07:11:22.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
